@@ -7,10 +7,9 @@ app = Flask(__name__)
 def home():
     return jsonify({
         "status": "ok",
-        "message": "Hello from CI/CD on AWS Ubuntu!",
-        "version": "1.0"
+        "message": "CI/CD pipeline worked automatically!",
+        "version": "2.0"
     }), 200
-
 
 @app.route("/health")
 def health():
